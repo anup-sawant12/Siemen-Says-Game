@@ -1,0 +1,6 @@
+Steps for the game
+
+1. make interface  
+2. press any key to start
+3. Button flash
+4. button press
